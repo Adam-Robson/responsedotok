@@ -23,4 +23,9 @@ describe('proxy', () => {
       'https://site.example/_not-found',
     );
   });
+
+  test('sets the 404 status itself, since hosts may serve the page as 200', () => {
+    expect(proxy(request('/p/nope')).status).toBe(404);
+    expect(proxy(request('/p/id')).status).toBe(200);
+  });
 });

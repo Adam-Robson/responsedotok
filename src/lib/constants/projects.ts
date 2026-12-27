@@ -3,7 +3,7 @@ import type { ProjectEntry } from '@/lib/types/project-entry';
 /** The hand-picked project list. Array order is display order. */
 export const PROJECTS: readonly ProjectEntry[] = [
   { repo: 'id', title: 'le fog', kind: 'site' },
-  { repo: 'container', kind: 'template', embed: true },
+  { repo: 'container', kind: 'template' },
   { repo: 'shufffle', kind: 'library' },
   { repo: 'weather', kind: 'server' },
   { repo: 'express-typescript-server', kind: 'server' },
